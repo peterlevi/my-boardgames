@@ -8073,7 +8073,10 @@ function vRange(input, scale, label) {
     // One stop is a thing with a name — except on the scales read as
     // quantities, where the range it covers is the more useful fact: "Medium
     // light" does not say where it stops and "1.5–2.5" does.
-    if (i === j && !num) return a.s || a.n;
+    // On a named scale one stop is said in full ("Fair amount"); only a span
+    // uses the short names ("Low–Fair"), so the widest caption is the full
+    // name and the control reserves no room it never fills.
+    if (i === j && !num) return scale.brief === 'level' ? a.n : (a.s || a.n);
     if (scale.brief === 'level') return (a.s || a.n) + '–' + (b.s || b.n);
     // Everything past here is a span on a scale whose names are phrases, so
     // it reads as numbers. The unit belongs to the reading, not to each end

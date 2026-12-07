@@ -357,9 +357,10 @@ def scales():
         # snaps to its stops.
         # `brief` is how the collapsed control says what is picked, with nine
         # filters sharing one row:
-        #   "level" — name the stops, always ("Fair", "Fair–High"): short
-        #             names, as "Low–Fair amount" alone pushed the ninth
-        #             filter onto a second line on a 14" laptop.
+        #   "level" — name the stops, always: one in full ("Fair amount"),
+        #             a span by the short names ("Fair–High"), as "Low–Fair
+        #             amount" pushed the ninth filter onto a second line on a
+        #             14" laptop.
         #   "band"  — name one stop, but give a span as numbers: the band
         #             names here are phrases and two of them will not fit.
         #   "num"   — always the numbers being filtered on. Weight and time

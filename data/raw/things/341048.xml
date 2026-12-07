@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='utf-8'?>
+<items><item type="boardgame" id="341048">
+         <thumbnail>https://cf.geekdo-images.com/cs7Oby2YsVe-lcP65FdXgQ__small/img/v2UqsOmM4S29dr5LGVNgvwnHJWc=/fit-in/200x150/filters:strip_icc()/pic6240235.jpg</thumbnail>
+      <image>https://cf.geekdo-images.com/cs7Oby2YsVe-lcP65FdXgQ__original/img/DJbG07GNboe4pK1_8W8UHe0UKCU=/0x0/filters:format(jpeg)/pic6240235.jpg</image>
+   	                                  				
+				<name type="primary" sortindex="1" value="Free Ride" />
+			
+						                               				
+				<name type="alternate" sortindex="1" value="Freie Fahrt" />
+			
+						               													<description>Around the end of the 19th century, a growing network of railway lines was built in Europe, allowing people to travel to the major cities to visit beautiful structures influenced by Art Nouveau and Historicism.
+
+In Free Ride, you are one of several people in charge of building railway lines, connecting the cities in Europe, and carrying passengers to those cities. The game board shows 45 cities connected by a network of potential routes, and all railway lines built will be one of three types: lines owned by you, lines owned by fellow players, and state-owned lines. When you travel along railway lines, you pay nothing to travel on your lines and state-owned lines. To travel on a fellow player&amp;rsquo;s line, however, you must pay them 1 coin, which converts their line to state-owned. From then on, traveling on that line is free for all players. As coins are limited, you should carefully balance the building of your lines with the conversion of fellow players' lines to state-owned lines.
+
+Where do you want to build? At the start of play, each player drafts part of a travel route. Multiple travel routes are available for choosing, and each travel route consists of three cards. When you choose a route, you take either the first and second cards or the second and third cards as your starting and ending point (in that order). Return the unchosen card of that route to the box.
+
+Once the third deck is empty, you can either withdraw from the game with uncompleted routes (returning those cards to the box) or keep taking turns until you finish all your routes, at which point you immediately gain 1 coin and withdraw. In either situation, you earn 1 coin (and do nothing else) on each subsequent turn. Once all players have withdrawn, you tally your score, earning 3 points for each coin, 5 points for the first card you have of a city, and 2 points for each other card you have of a city. (Each of the 45 cities appears once in each of the three decks.) Whoever has the most points wins.
+
+Free Ride also offers a difficult solo challenge!
+
+</description>
+										      	               				<yearpublished value="2021" />
+						               				<minplayers value="1" />
+						               				<maxplayers value="5" />
+						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="35">
+			
+		<results numplayers="1">		
+					<result value="Best" numvotes="5" />
+					<result value="Recommended" numvotes="12" />
+					<result value="Not Recommended" numvotes="10" />
+				</results>					
+			
+		<results numplayers="2">		
+					<result value="Best" numvotes="4" />
+					<result value="Recommended" numvotes="10" />
+					<result value="Not Recommended" numvotes="7" />
+				</results>					
+			
+		<results numplayers="3">		
+					<result value="Best" numvotes="8" />
+					<result value="Recommended" numvotes="15" />
+					<result value="Not Recommended" numvotes="3" />
+				</results>					
+			
+		<results numplayers="4">		
+					<result value="Best" numvotes="15" />
+					<result value="Recommended" numvotes="8" />
+					<result value="Not Recommended" numvotes="0" />
+				</results>					
+			
+		<results numplayers="5">		
+					<result value="Best" numvotes="5" />
+					<result value="Recommended" numvotes="13" />
+					<result value="Not Recommended" numvotes="2" />
+				</results>					
+			
+		<results numplayers="5+">		
+					<result value="Best" numvotes="0" />
+					<result value="Recommended" numvotes="0" />
+					<result value="Not Recommended" numvotes="10" />
+				</results>					
+	</poll>
+<poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+  <result name="bestwith" value="Best with 4 players" />
+  <result name="recommmendedwith" value="Recommended with 1–5 players" />
+</poll-summary> 			               				<playingtime value="90" />
+						               				<minplaytime value="50" />
+						               				<maxplaytime value="90" />
+						               				<minage value="10" />
+						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="4">
+			<results>		
+					<result value="2" numvotes="0" />
+					<result value="3" numvotes="0" />
+					<result value="4" numvotes="0" />
+					<result value="5" numvotes="0" />
+					<result value="6" numvotes="0" />
+					<result value="8" numvotes="0" />
+					<result value="10" numvotes="2" />
+					<result value="12" numvotes="1" />
+					<result value="14" numvotes="1" />
+					<result value="16" numvotes="0" />
+					<result value="18" numvotes="0" />
+					<result value="21 and up" numvotes="0" />
+				</results>					
+	</poll> 			      			<poll name="language_dependence" title="Language Dependence" totalvotes="2">
+			
+		<results>		
+					<result level="1" value="No necessary in-game text" numvotes="2" />
+					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+					<result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+					<result level="5" value="Unplayable in another language" numvotes="0" />
+				</results>					
+	</poll> 			      			 			      				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="1034" value="Trains" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="1011" value="Transportation" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="1097" value="Travel" />
+		
+									
+			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2883" value="Connections" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2912" value="Contracts" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2947" value="Movement Points" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2081" value="Network and Route Building" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2007" value="Pick-up and Deliver" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2874" value="Victory Points as a Resource" />
+		
+									
+			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="50153" value="Continents: Europe" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+		
+									
+			
+
+			      			
+
+			      			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgameaccessory" id="380818" value="Free Ride: GameMaker3D City Indicators" />
+		
+									
+			
+
+			      			
+
+			      			
+
+			      			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgameimplementation" id="419192" value="Free Ride USA" />
+		
+									
+			
+
+			      			
+
+			      	      	      				
+		 			
+
+			
+		
+					<link type="boardgamedesigner" id="141" value="Friedemann Friese" />
+		
+									
+			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgameartist" id="4959" value="Harald Lieske" />
+		
+									
+			
+
+			      	      				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="58" value="2F-Spiele" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="3" value="Rio Grande Games" />
+		
+									
+			
+
+			
+			<videos total="22">
+						<video id="575211" title="Free Ride - Critique" category="review" language="French" link="http://www.youtube.com/watch?v=AWATlDSnQ4Q" username="Hyvll" userid="1597619" postdate="2025-10-03T21:59:16-05:00" />
+						<video id="554696" title="All the Games with Steph: Free Ride" category="instructional" language="English" link="http://www.youtube.com/watch?v=rDAkPugilkk" username="boardgamersteph" userid="212591" postdate="2025-05-18T23:08:50-05:00" />
+						<video id="528972" title="The Boardgame Mechanics Review Freie Fahrt (Free Ride)" category="review" language="English" link="http://www.youtube.com/watch?v=Y0BPbPL27uA" username="BoardgameMechanics" userid="1339218" postdate="2024-12-16T08:20:28-06:00" />
+						<video id="421928" title="Freie Fahrt Regeln Anleitung - Brettspiel - 2F Spiele - Friedemann Friese" category="instructional" language="German" link="http://www.youtube.com/watch?v=qMSnCdIHfmg" username="Brettspiel Guru" userid="1959498" postdate="2023-02-04T11:43:08-06:00" />
+						<video id="421387" title="Free Ride - Freie Fahrt (gioco da tavolo) - Tutorial italiano" category="instructional" language="Italian" link="http://www.youtube.com/watch?v=snR16NhaQ3g" username="IlPuntoLudico" userid="3449840" postdate="2023-02-01T04:20:31-06:00" />
+						<video id="386981" title="Freie Fahrt - Brettspiel Unboxing (2F Spiele)" category="unboxing" language="German" link="http://www.youtube.com/watch?v=3ij3YV0DFvQ" username="Madhunter" userid="1062702" postdate="2022-06-24T07:16:32-05:00" />
+						<video id="370737" title="Straight Up Solo with John LaRuffa - Free Ride " category="review" language="English" link="http://www.youtube.com/watch?v=VmxLfOkK778" username="magnus1515" userid="109899" postdate="2022-03-12T10:41:22-06:00" />
+						<video id="369537" title="Unbiased Unboxing with John LaRuffa - Free Ride" category="unboxing" language="English" link="http://www.youtube.com/watch?v=q5g6mJKJqjo" username="magnus1515" userid="109899" postdate="2022-03-05T12:37:29-06:00" />
+						<video id="368105" title="Free Ride - Daily Game Unboxing" category="other" language="English" link="http://www.youtube.com/watch?v=4X5hi4o-HT0" username="TomVasel" userid="722" postdate="2022-02-24T08:03:35-06:00" />
+						<video id="367902" title="Free Ride Board Game Review" category="review" language="English" link="http://www.youtube.com/watch?v=WDunTsyidjk" username="kdelp" userid="246218" postdate="2022-02-23T07:01:02-06:00" />
+						<video id="367052" title="Free Ride Review - with Chris and Wendy Yi" category="review" language="English" link="http://www.youtube.com/watch?v=K84XSUSrnnQ" username="TomVasel" userid="722" postdate="2022-02-17T14:00:23-06:00" />
+						<video id="365642" title="jPlay walks through &quot;Free Ride&quot; (Board Game)" category="session" language="English" link="http://www.youtube.com/watch?v=eYBHjajDubU" username="JoystickZ" userid="539353" postdate="2022-02-09T15:47:02-06:00" />
+						<video id="363503" title="Freie Fahrt - Das sind unsere ersten Eindrücke - Besprechung von Carl &amp; Ben direkt nach der Partie" category="review" language="German" link="http://www.youtube.com/watch?v=3Os7X8auhxo" username="toerck" userid="154564" postdate="2022-01-28T22:11:43-06:00" />
+						<video id="361568" title="Free ride i coś wam opowiem" category="review" language="Polish" link="http://www.youtube.com/watch?v=alAyG0dVyo0" username="MaMiKr" userid="1722436" postdate="2022-01-17T14:12:18-06:00" />
+						<video id="360710" title="If Ticket to Ride &amp; Trans America Had a Baby! Free Ride Review with the Game Boy Geek" category="review" language="English" link="http://www.youtube.com/watch?v=ilH5lBmu08E" username="dkingnu" userid="32736" postdate="2022-01-12T09:46:19-06:00" />
+					</videos>
+
+	
+
+	
+	
+	
+   		<statistics page="1">
+								<ratings>
+			<usersrated value="1049" />
+			<average value="7.08697" />
+			<bayesaverage value="5.98274" />
+
+			<ranks>
+															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="3351" bayesaverage="5.98274" />
+																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="1500" bayesaverage="6.11125" />
+											<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="1046" bayesaverage="6.11251" />
+												</ranks>
+
+			<stddev value="1.30493" />
+			<median value="0" />
+			<owned value="1569" />
+			<trading value="49" />
+			<wanting value="121" />
+			<wishing value="611" />
+			<numcomments value="266" />
+			<numweights value="39" />
+			<averageweight value="2.5128" />
+			</ratings>
+								</statistics>
+     
+	
+          
+</item>
+</items>

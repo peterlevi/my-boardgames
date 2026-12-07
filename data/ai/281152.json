@@ -1,0 +1,53 @@
+{
+ "confidence": "high",
+ "summary": "On the Underground is a light-to-medium network-building game where players extend their own subway/U-Bahn lines across London or Berlin, racing to connect stations and landmarks to maximize passenger traffic. It's quick-playing with simple rules but meaningful route-planning tension as the shared map fills in.",
+ "praised": [
+  "easy to teach, quick turns",
+  "satisfying tactile network-building puzzle",
+  "two included maps (London/Berlin) add variety",
+  "good gateway train game"
+ ],
+ "criticised": [
+  "limited long-term strategic depth",
+  "can feel like a race with little direct player interaction",
+  "some randomness in landmark/station draws"
+ ],
+ "interaction": {
+  "level": "Medium",
+  "kind": "shared network building and blocking",
+  "detail": "All players build lines on the same board, so claiming routes or landmarks ahead of rivals directly limits their options even though each player primarily tracks their own line lengths and passenger counts. The track network itself is the shared, ever-growing game state."
+ },
+ "scoring": {
+  "subsystems": [
+   "line connection scoring"
+  ],
+  "sources": [
+   "stations connected",
+   "landmarks linked",
+   "line completion bonuses",
+   "passenger/traffic scoring"
+  ],
+  "winning_score": 60,
+  "tally": "running",
+  "shape": "sum",
+  "ends_by": [
+   "exhaustion",
+   "end_trigger"
+  ],
+  "how_you_win": "Players extend their lines each round using a limited movement budget until the station/connection supply is exhausted, and whoever has scored the most points from connected stations and landmarks wins."
+ },
+ "similar": [
+  "Ticket to Ride",
+  "Tsuro",
+  "Metro",
+  "Trans Europa",
+  "Free Ride"
+ ],
+ "teachers": [
+  "Watch It Played",
+  "Rahdo Runs Through",
+  "Before You Play"
+ ],
+ "_fingerprint": "44288a462ac936cf",
+ "_name": "On the Underground: London / Berlin"
+}

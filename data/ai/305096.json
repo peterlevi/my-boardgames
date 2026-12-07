@@ -1,0 +1,57 @@
+{
+ "confidence": "medium",
+ "summary": "A dense, engine-building euro where each player guides a tribe through hunting, migration, and culture-building via overlapping subsystems of tracks, bags, and cards. It plays like a tableau/worker-placement hybrid with heavy iconography and a steep learning curve, rewarding efficient long-term planning over reactive play.",
+ "praised": [
+  "satisfying variety of paths to score",
+  "strong production and art",
+  "good solo mode",
+  "rewards planning and engine optimization"
+ ],
+ "criticised": [
+  "rules overhead and icon-heavy teaching",
+  "can feel like several games stapled together",
+  "long first play, downtime in higher player counts"
+ ],
+ "interaction": {
+  "level": "Low",
+  "kind": "mostly parallel play with area majority skirmishes",
+  "detail": "Most of each turn happens on your own tribe board and tracks, with interaction limited to competing for shared territory tiles, auction-based turn order, and occasional majority scoring on the shared map. The bulk of the game state is private to each player."
+ },
+ "scoring": {
+  "subsystems": [
+   "tribe development tracks",
+   "megafauna hunting",
+   "megalithic structures/territory",
+   "resource set collection"
+  ],
+  "sources": [
+   "tech/tradition track advancement",
+   "hunting big game",
+   "building structures",
+   "territory majority",
+   "end-game card bonuses"
+  ],
+  "winning_score": 120,
+  "tally": "mixed",
+  "shape": "sum",
+  "ends_by": [
+   "end_trigger",
+   "fixed_length"
+  ],
+  "how_you_win": "The game ends once a triggering condition (such as a player completing a set number of eras/track milestones) is met, and whoever has accumulated the most points across tracks, hunts, and structures wins."
+ },
+ "similar": [
+  "Dice Hospital",
+  "Lords of Vegas",
+  "Trickerion",
+  "Raiders of the North Sea",
+  "On Mars"
+ ],
+ "teachers": [
+  "Rahdo Runs Through",
+  "Watch It Played",
+  "JonGetsGames"
+ ],
+ "_fingerprint": "0f7010eea8e9e8b4",
+ "_name": "Endless Winter: Paleoamericans"
+}

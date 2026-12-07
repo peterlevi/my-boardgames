@@ -1,0 +1,53 @@
+{
+ "confidence": "medium",
+ "summary": "Mosaic is Glenn Drover's attempt at a streamlined civilization game, where players pick actions to collect 'pillars' representing different aspects of civilization (military, culture, trade, etc.) and chase specialization bonuses called Golden Ages. It plays as an action-selection/push-your-luck game rather than a map-based 4X, with civilizations developing in parallel rather than clashing directly.",
+ "praised": [
+  "accessible entry point into civ-building themes",
+  "variable player powers add asymmetry",
+  "push-your-luck action queue adds tension"
+ ],
+ "criticised": [
+  "reception was mixed given the pedigree and hype",
+  "can feel more like an abstract action-selection game than a 'civilization' experience",
+  "bookkeeping and tag-tracking can slow turns"
+ ],
+ "interaction": {
+  "level": "Low",
+  "kind": "shared action board with mostly parallel civilization building",
+  "detail": "Players select from a shared pool of eight actions, so choices can be blocked or taken by others, but the actual building of pillars, tags, and Golden Ages happens on each player's own civilization board. There is no direct military conflict between players."
+ },
+ "scoring": {
+  "subsystems": [
+   "pillar/tag collection",
+   "Golden Age specialization bonuses"
+  ],
+  "sources": [
+   "pillars acquired",
+   "Golden Ages achieved",
+   "end-game set bonuses",
+   "leftover resources"
+  ],
+  "winning_score": 100,
+  "tally": "mixed",
+  "shape": "sum",
+  "ends_by": [
+   "fixed_length",
+   "end_trigger"
+  ],
+  "how_you_win": "Play proceeds through a set number of rounds/ages as civilizations accumulate pillars and tags, and the player with the highest combined score from pillars, Golden Ages, and bonuses at the end wins."
+ },
+ "similar": [
+  "Through the Ages",
+  "7 Wonders",
+  "Clash of Cultures",
+  "Nations",
+  "Innovation"
+ ],
+ "teachers": [
+  "Watch It Played",
+  "Rahdo Runs Through",
+  "JonGetsGames"
+ ],
+ "_fingerprint": "b024081c9bd91826",
+ "_name": "Mosaic: A Story of Civilization"
+}

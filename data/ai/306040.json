@@ -1,0 +1,57 @@
+{
+ "confidence": "high",
+ "summary": "Merv is a tight, tense economic euro where players use a rondel-like system to gain resources and influence while racing to build up the city of Merv before the Mongol invasion arrives. Every action is costly and the threat of the approaching horde creates real pressure on whether to invest in your own development or help defend the walls.",
+ "praised": [
+  "elegant interlocking systems with little wasted rules overhead",
+  "thematic tension from the invasion clock",
+  "satisfying auction-based turn order",
+  "replayable modular board"
+ ],
+ "criticised": [
+  "can feel mean or swingy if someone under-invests in defense",
+  "dry theme execution for some",
+  "AP-prone due to tight resource decisions"
+ ],
+ "interaction": {
+  "level": "Medium",
+  "kind": "shared threat management and competitive contracts",
+  "detail": "Players compete for limited contracts, court positions, and donation slots on a shared board, and the city's wall defense is a collective resource everyone depends on even as they race each other for individual prestige. Each player has a personal rondel/economy but the central city map and invasion track are fully shared."
+ },
+ "scoring": {
+  "subsystems": [
+   "court/caravanserai influence",
+   "mosque donations",
+   "contract fulfillment",
+   "wall defense bonus/penalty"
+  ],
+  "sources": [
+   "noble/court tile placement",
+   "donation track position",
+   "completed trade contracts",
+   "building ownership",
+   "end-game wall survival bonus"
+  ],
+  "winning_score": 90,
+  "tally": "mixed",
+  "shape": "sum",
+  "ends_by": [
+   "fixed_length",
+   "sudden_death"
+  ],
+  "how_you_win": "The game plays out over a fixed set of rounds building toward the Mongol attack; if the walls fail, underprepared players are penalized or eliminated from scoring, and otherwise whoever has built the most prestige across court, contracts, and donations wins."
+ },
+ "similar": [
+  "Teotihuacan",
+  "Tzolk'in",
+  "Trismegistus",
+  "Pipeline",
+  "Barrage"
+ ],
+ "teachers": [
+  "Rahdo Runs Through",
+  "Watch It Played",
+  "JonGetsGames"
+ ],
+ "_fingerprint": "ddfa185c55e0ca3c",
+ "_name": "Merv: The Heart of the Silk Road"
+}

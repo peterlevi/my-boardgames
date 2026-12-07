@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<items totalitems="24" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse" pubdate="Mon, 23 Nov 2026 20:41:21 +0000">
+<items totalitems="25" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse" pubdate="Mon, 07 Dec 2026 11:39:47 +0000">
 		<item objecttype="thing" objectid="202976" subtype="boardgameexpansion" collid="98869296">
 	<name sortindex="1">7 Wonders Duel: Pantheon</name>
 		<yearpublished>2016</yearpublished>			<image>https://cf.geekdo-images.com/iQRqtxgRuh-4J5vYLdhsMg__original/img/rwOQ9RK6_C9gIy-g_dgkdF6Mb7Y=/0x0/filters:format(png)/pic3143885.png</image>
 		<thumbnail>https://cf.geekdo-images.com/iQRqtxgRuh-4J5vYLdhsMg__small/img/7KX-iJ5e3ZW0LnbEd9OQHRSpHG8=/fit-in/200x150/filters:strip_icc()/pic3143885.png</thumbnail>
-		<stats minplayers="2"																	maxplayers="2"																	minplaytime="30"																	maxplaytime="30"																	playingtime="30"																	numowned="52429" >
-				<rating value="8">			<usersrated value="16679" />			<average value="7.99322" />
-			<bayesaverage value="7.62004" />			<stddev value="1.19898" />
+		<stats minplayers="2"																	maxplayers="2"																	minplaytime="30"																	maxplaytime="30"																	playingtime="30"																	numowned="52500" >
+				<rating value="8">			<usersrated value="16695" />			<average value="7.99323" />
+			<bayesaverage value="7.61891" />			<stddev value="1.19878" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.62004" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.65792" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.61891" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.6565" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 07:37:50" />
 	<numplays>5</numplays>			<comment>2
@@ -20,12 +20,12 @@ Integrates well with the game, and adds a layer of depth. But it does break the 
 	<name sortindex="1">Catan: Cities &amp; Knights</name>
 		<yearpublished>1998</yearpublished>			<image>https://cf.geekdo-images.com/CQHOCJI6EFUUsQiGXS9oHg__original/img/o2_Y3Gog9AWWCnEN8MJTuyteZHc=/0x0/filters:format(jpeg)/pic8828016.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/CQHOCJI6EFUUsQiGXS9oHg__small/img/_dw5VORmaXo2j_MYCKVega8aYbw=/fit-in/200x150/filters:strip_icc()/pic8828016.jpg</thumbnail>
-		<stats minplayers="3"																	maxplayers="4"																	minplaytime="90"																	maxplaytime="150"																	playingtime="150"																	numowned="50270" >
-				<rating value="6">			<usersrated value="22124" />			<average value="7.45364" />
-			<bayesaverage value="7.14681" />			<stddev value="1.46727" />
+		<stats minplayers="3"																	maxplayers="4"																	minplaytime="90"																	maxplaytime="150"																	playingtime="150"																	numowned="50365" >
+				<rating value="6">			<usersrated value="22147" />			<average value="7.45422" />
+			<bayesaverage value="7.14727" />			<stddev value="1.46687" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.14681" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.12469" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.14727" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.12521" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="1" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 14:12:50" />
 	<numplays>1</numplays>			<comment>4 (3)
@@ -36,13 +36,13 @@ Not bad, but feels a bit too fiddly, and changes the game too much, to an extent
 	<name sortindex="1">Catan: Seafarers</name>
 		<yearpublished>1997</yearpublished>			<image>https://cf.geekdo-images.com/v8ll_1CxVGP-KN-NqkoQsg__original/img/HQqjNMRHo7Nxuoa72J5yyIq-NCY=/0x0/filters:format(jpeg)/pic8828019.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/v8ll_1CxVGP-KN-NqkoQsg__small/img/1Kuh2BgF2fqDNHijFUZHBqjKwOA=/fit-in/200x150/filters:strip_icc()/pic8828019.jpg</thumbnail>
-		<stats minplayers="3"																	maxplayers="4"																	minplaytime="90"																	maxplaytime="90"																	playingtime="90"																	numowned="53662" >
-				<rating value="7">			<usersrated value="21663" />			<average value="7.1645" />
-			<bayesaverage value="6.9089" />			<stddev value="1.34232" />
+		<stats minplayers="3"																	maxplayers="4"																	minplaytime="90"																	maxplaytime="90"																	playingtime="90"																	numowned="53761" >
+				<rating value="7">			<usersrated value="21689" />			<average value="7.16419" />
+			<bayesaverage value="6.90841" />			<stddev value="1.34222" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.9089" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.8827" />
-								<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="Not Ranked" bayesaverage="6.9306" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.90841" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.88273" />
+								<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="Not Ranked" bayesaverage="6.93034" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 14:12:57" />
 	<numplays>2</numplays>			<comment>4 (3)
@@ -54,11 +54,11 @@ We usually prefer playing Catan without expansions, but if we are to add one, it
 	<name sortindex="1">Catan: Treasures, Dragons &amp; Adventurers</name>
 		<yearpublished>2009</yearpublished>			<image>https://cf.geekdo-images.com/jgEraz-Juo8NZKTOrfzo8w__original/img/5mu1wKyqie1yt9Hf3bdhq-ejLok=/0x0/filters:format(jpeg)/pic6125710.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/jgEraz-Juo8NZKTOrfzo8w__small/img/VcB_SaI8kTHqoxRyuM66c5RdbI8=/fit-in/200x150/filters:strip_icc()/pic6125710.jpg</thumbnail>
-		<stats minplayers="3"																	maxplayers="4"																	minplaytime="90"																	maxplaytime="90"																	playingtime="90"																	numowned="1943" >
-				<rating value="N/A">			<usersrated value="282" />			<average value="7.5005" />
-			<bayesaverage value="5.68317" />			<stddev value="1.54642" />
+		<stats minplayers="3"																	maxplayers="4"																	minplaytime="90"																	maxplaytime="90"																	playingtime="90"																	numowned="1948" >
+				<rating value="N/A">			<usersrated value="283" />			<average value="7.50933" />
+			<bayesaverage value="5.68339" />			<stddev value="1.5508" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.68317" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.68339" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 14:13:13" />
 	<numplays>0</numplays>			<comment>(shrink)
@@ -68,12 +68,12 @@ We usually prefer playing Catan without expansions, but if we are to add one, it
 	<name sortindex="1">Food Chain Magnate: The Ketchup Mechanism &amp; Other Ideas</name>
 		<yearpublished>2019</yearpublished>			<image>https://cf.geekdo-images.com/5D_bKoIGmYkyWDlhrXdkNQ__original/img/E8qg1LhFMa6WPpXMncsI7PFX28o=/0x0/filters:format(jpeg)/pic4545980.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/5D_bKoIGmYkyWDlhrXdkNQ__small/img/wLK07N5hFoIuowkoq8M3etxb8_0=/fit-in/200x150/filters:strip_icc()/pic4545980.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="6"																	minplaytime="120"																	maxplaytime="240"																	playingtime="240"																	numowned="7159" >
-				<rating value="N/A">			<usersrated value="1352" />			<average value="8.77262" />
-			<bayesaverage value="6.64714" />			<stddev value="1.33211" />
+		<stats minplayers="2"																	maxplayers="6"																	minplaytime="120"																	maxplaytime="240"																	playingtime="240"																	numowned="7169" >
+				<rating value="N/A">			<usersrated value="1356" />			<average value="8.77078" />
+			<bayesaverage value="6.64584" />			<stddev value="1.33162" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.64714" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.93392" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.64584" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.93358" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-30 01:18:03" />
 	<numplays>0</numplays>			<comment>(shrink)</comment>			<haspartslist>-shrink</haspartslist>	</item>
@@ -81,12 +81,12 @@ We usually prefer playing Catan without expansions, but if we are to add one, it
 	<name sortindex="1">Great Western Trail: Rails to the North</name>
 		<yearpublished>2018</yearpublished>			<image>https://cf.geekdo-images.com/5p3A6CNiScrt8JWgU1a48g__original/img/IuhBP8gvKZVcdpDjs--jAQgQ-qI=/0x0/filters:format(jpeg)/pic4039881.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/5p3A6CNiScrt8JWgU1a48g__small/img/zfvAEo44RkFnRh-35Sie4RZq2dU=/fit-in/200x150/filters:strip_icc()/pic4039881.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="4"																	minplaytime="75"																	maxplaytime="150"																	playingtime="150"																	numowned="12449" >
-				<rating value="N/A">			<usersrated value="4107" />			<average value="8.41049" />
-			<bayesaverage value="7.32085" />			<stddev value="1.21564" />
+		<stats minplayers="2"																	maxplayers="4"																	minplaytime="75"																	maxplaytime="150"																	playingtime="150"																	numowned="12453" >
+				<rating value="N/A">			<usersrated value="4112" />			<average value="8.4099" />
+			<bayesaverage value="7.31875" />			<stddev value="1.21636" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.32085" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.54412" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.31875" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.54409" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 07:54:55" />
 	<numplays>0</numplays>			<comment>(shrink)
@@ -96,11 +96,11 @@ We usually prefer playing Catan without expansions, but if we are to add one, it
 	<name sortindex="1">Innovation: Artifacts of History</name>
 		<yearpublished>2016</yearpublished>			<image>https://cf.geekdo-images.com/YOLyhFbMMdGBFcMpOkQI3g__original/img/Zqty7W5k-zn-1uXl_IkYehvNpIo=/0x0/filters:format(jpeg)/pic3912059.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/YOLyhFbMMdGBFcMpOkQI3g__small/img/hjVyEmW26RJo00PlMucQ8Jn_0js=/fit-in/200x150/filters:strip_icc()/pic3912059.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="5"																	minplaytime="45"																	maxplaytime="60"																	playingtime="60"																	numowned="1016" >
-				<rating value="N/A">			<usersrated value="201" />			<average value="7.42976" />
-			<bayesaverage value="5.65204" />			<stddev value="1.58108" />
+		<stats minplayers="2"																	maxplayers="5"																	minplaytime="45"																	maxplaytime="60"																	playingtime="60"																	numowned="1014" >
+				<rating value="N/A">			<usersrated value="203" />			<average value="7.42306" />
+			<bayesaverage value="5.65234" />			<stddev value="1.57646" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.65204" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.65234" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 14:27:18" />
 	<numplays>0</numplays>			<comment>(shrink)
@@ -110,11 +110,11 @@ We usually prefer playing Catan without expansions, but if we are to add one, it
 	<name sortindex="1">Innovation: Cities of Destiny</name>
 		<yearpublished>2016</yearpublished>			<image>https://cf.geekdo-images.com/iXfgz17sknYySBuQ5qL8XA__original/img/ZoBjM4jW0RuKsyhnc7iJSRkaLGk=/0x0/filters:format(jpeg)/pic3912058.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/iXfgz17sknYySBuQ5qL8XA__small/img/Q3NHkXdhFHyfug2I21viKdOO5Zk=/fit-in/200x150/filters:strip_icc()/pic3912058.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="4"																	minplaytime="30"																	maxplaytime="75"																	playingtime="75"																	numowned="1107" >
-				<rating value="N/A">			<usersrated value="270" />			<average value="7.76208" />
-			<bayesaverage value="5.73076" />			<stddev value="1.59869" />
+		<stats minplayers="2"																	maxplayers="4"																	minplaytime="30"																	maxplaytime="75"																	playingtime="75"																	numowned="1105" >
+				<rating value="N/A">			<usersrated value="272" />			<average value="7.75832" />
+			<bayesaverage value="5.73108" />			<stddev value="1.59355" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.73076" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.73108" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 14:27:21" />
 	<numplays>0</numplays>			<comment>(shrink)
@@ -124,12 +124,12 @@ We usually prefer playing Catan without expansions, but if we are to add one, it
 	<name sortindex="1">Innovation: Echoes of the Past</name>
 		<yearpublished>2011</yearpublished>			<image>https://cf.geekdo-images.com/PZ8zW_w03U5sBhGcnNKHIw__original/img/XcMP9XUyg8y9theJCZkdlpkcBuY=/0x0/filters:format(jpeg)/pic3910611.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/PZ8zW_w03U5sBhGcnNKHIw__small/img/8UMNVv6pr3KE-kmJ5Eso7jROx9k=/fit-in/200x150/filters:strip_icc()/pic3910611.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="5"																	minplaytime="60"																	maxplaytime="60"																	playingtime="60"																	numowned="6206" >
-				<rating value="6.5">			<usersrated value="1895" />			<average value="7.54686" />
-			<bayesaverage value="6.4051" />			<stddev value="1.41587" />
+		<stats minplayers="2"																	maxplayers="5"																	minplaytime="60"																	maxplaytime="60"																	playingtime="60"																	numowned="6204" >
+				<rating value="6.5">			<usersrated value="1894" />			<average value="7.54715" />
+			<bayesaverage value="6.40324" />			<stddev value="1.41619" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.4051" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.58137" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.40324" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.58034" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 14:27:27" />
 	<numplays>1</numplays>			<comment>(open)
@@ -141,12 +141,12 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Innovation: Figures in the Sand</name>
 		<yearpublished>2013</yearpublished>			<image>https://cf.geekdo-images.com/itYfk5CYuc1X9Wq0jv8MGQ__original/img/PnyG7vWLHbgO57X6FEqMGuP1SpI=/0x0/filters:format(jpeg)/pic3910616.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/itYfk5CYuc1X9Wq0jv8MGQ__small/img/Nac9Hy2HigETah3A_M8AC2n7ODU=/fit-in/200x150/filters:strip_icc()/pic3910616.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="6"																	minplaytime="30"																	maxplaytime="75"																	playingtime="75"																	numowned="2602" >
+		<stats minplayers="2"																	maxplayers="6"																	minplaytime="30"																	maxplaytime="75"																	playingtime="75"																	numowned="2600" >
 				<rating value="N/A">			<usersrated value="656" />			<average value="7.50448" />
-			<bayesaverage value="5.93634" />			<stddev value="1.5018" />
+			<bayesaverage value="5.93492" />			<stddev value="1.5018" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.93634" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.07168" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.93492" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.07061" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 14:27:31" />
 	<numplays>1</numplays>			<comment>(shrink)
@@ -156,12 +156,12 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">It&#039;s a Wonderful World: Corruption &amp; Ascension</name>
 		<yearpublished>2020</yearpublished>			<image>https://cf.geekdo-images.com/Zid_TKFdhrEzxNWm4QK9YQ__original/img/uePB8nLq_ou7eNe5H3cRi2JYPfo=/0x0/filters:format(jpeg)/pic5792120.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/Zid_TKFdhrEzxNWm4QK9YQ__small/img/4vYs2S-o1gX0QBH1uqig21xRkxA=/fit-in/200x150/filters:strip_icc()/pic5792120.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="7"																	minplaytime="45"																	maxplaytime="45"																	playingtime="45"																	numowned="9691" >
-				<rating value="N/A">			<usersrated value="2124" />			<average value="8.11883" />
-			<bayesaverage value="6.70646" />			<stddev value="1.14154" />
+		<stats minplayers="1"																	maxplayers="7"																	minplaytime="45"																	maxplaytime="45"																	playingtime="45"																	numowned="9714" >
+				<rating value="N/A">			<usersrated value="2129" />			<average value="8.11785" />
+			<bayesaverage value="6.70606" />			<stddev value="1.14065" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.70646" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.92812" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="6.70606" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="6.9293" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-12-04 13:32:13" />
 	<numplays>0</numplays>			<comment>(shrink)</comment>				</item>
@@ -169,12 +169,12 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Lost Ruins of Arnak: Expedition Leaders</name>
 		<yearpublished>2021</yearpublished>			<image>https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__original/img/TKJnD49aci6Soc214_MTUe1iNmg=/0x0/filters:format(png)/pic6253876.png</image>
 		<thumbnail>https://cf.geekdo-images.com/U4aoXbKATU7YbA8bAT73FQ__small/img/g0aac2-OQvMbEPXv1vIvSumPmkA=/fit-in/200x150/filters:strip_icc()/pic6253876.png</thumbnail>
-		<stats minplayers="1"																	maxplayers="4"																	minplaytime="30"																	maxplaytime="120"																	playingtime="120"																	numowned="37198" >
-				<rating value="N/A">			<usersrated value="10070" />			<average value="8.71632" />
-			<bayesaverage value="8.0429" />			<stddev value="1.00378" />
+		<stats minplayers="1"																	maxplayers="4"																	minplaytime="30"																	maxplaytime="120"																	playingtime="120"																	numowned="37375" >
+				<rating value="N/A">			<usersrated value="10090" />			<average value="8.71717" />
+			<bayesaverage value="8.04463" />			<stddev value="1.00348" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="8.0429" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="8.16697" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="8.04463" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="8.16852" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-12-04 13:33:30" />
 	<numplays>0</numplays>			<comment>(shrink)</comment>			<haspartslist>-shrink</haspartslist>	</item>
@@ -182,24 +182,36 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">More Containers</name>
 		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/90mBTr7byh16dKQIAGYUvA__original/img/hUF9KmQWe0OdlhR3mJ8spM42V-E=/0x0/filters:format(jpeg)/pic9506830.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/90mBTr7byh16dKQIAGYUvA__small/img/dQZ6BwbjORmvaSsLUwjbZl4H_KI=/fit-in/200x150/filters:strip_icc()/pic9506830.jpg</thumbnail>
-		<stats minplayers="3"																	maxplayers="5"																																																																				numowned="2596" >
-				<rating value="N/A">			<usersrated value="123" />			<average value="7.72702" />
-			<bayesaverage value="5.59656" />			<stddev value="1.59662" />
+		<stats minplayers="3"																	maxplayers="5"																																																																				numowned="2653" >
+				<rating value="N/A">			<usersrated value="128" />			<average value="7.72987" />
+			<bayesaverage value="5.60109" />			<stddev value="1.57216" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.59656" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.60109" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-07-05 04:12:54" />
 	<numplays>0</numplays>			<comment>(shrink)</comment>				</item>
+		<item objecttype="thing" objectid="190049" subtype="boardgameexpansion" collid="152453760">
+	<name sortindex="1">Orléans: Fan-Kit</name>
+		<yearpublished>2014</yearpublished>			<image>https://cf.geekdo-images.com/CVDlvS-8jHwegK1GE1CvMA__original/img/-TqcxDLoL_pjnKwRNDx_scJH5Fo=/0x0/filters:format(jpeg)/pic2622791.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/CVDlvS-8jHwegK1GE1CvMA__small/img/3TvuraqndSeBw2Q3PbY_rHec1MA=/fit-in/200x150/filters:strip_icc()/pic2622791.jpg</thumbnail>
+		<stats minplayers="2"																	maxplayers="5"																																																																				numowned="1694" >
+				<rating value="N/A">			<usersrated value="372" />			<average value="8.16191" />
+			<bayesaverage value="5.86498" />			<stddev value="1.28615" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.86498" />
+											</ranks>		</rating>
+			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-07 05:38:16" />
+	<numplays>0</numplays>							</item>
 		<item objecttype="thing" objectid="204814" subtype="boardgameexpansion" collid="98856753">
 	<name sortindex="1">Orléans: Trade &amp; Intrigue</name>
 		<yearpublished>2016</yearpublished>			<image>https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__original/img/2bfq1WL5ILWHI7eDP-YmcHsZ3Pc=/0x0/filters:format(jpeg)/pic6228509.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/oIkUXEamzeUHHf-Jhow_zg__small/img/wbOQBQrLGZRxaOxlYzJ6sMgF6e4=/fit-in/200x150/filters:strip_icc()/pic6228509.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="5"																	minplaytime="90"																	maxplaytime="90"																	playingtime="90"																	numowned="14511" >
-				<rating value="N/A">			<usersrated value="3914" />			<average value="8.37747" />
-			<bayesaverage value="7.27378" />			<stddev value="1.05771" />
+		<stats minplayers="2"																	maxplayers="5"																	minplaytime="90"																	maxplaytime="90"																	playingtime="90"																	numowned="14522" >
+				<rating value="N/A">			<usersrated value="3919" />			<average value="8.37564" />
+			<bayesaverage value="7.27071" />			<stddev value="1.05785" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.27378" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.49572" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.27071" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.49365" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 07:31:43" />
 	<numplays>0</numplays>			<comment>(open)
@@ -208,11 +220,12 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Ra: Traders</name>
 		<yearpublished>2025</yearpublished>			<image>https://cf.geekdo-images.com/BC3Lz66IKiCmDk3m92_f1A__original/img/Yv4yFvXNX2_b64S1F9snJRqOXDM=/0x0/filters:format(png)/pic8362420.png</image>
 		<thumbnail>https://cf.geekdo-images.com/BC3Lz66IKiCmDk3m92_f1A__small/img/149fKktHp9AxFgCUttQgNKC5-gc=/fit-in/200x150/filters:strip_icc()/pic8362420.png</thumbnail>
-		<stats minplayers="2"																	maxplayers="5"																	minplaytime="30"																	maxplaytime="60"																	playingtime="60"																	numowned="2930" >
-				<rating value="N/A">			<usersrated value="392" />			<average value="7.91423" />
-			<bayesaverage value="5.83923" />			<stddev value="1.40316" />
+		<stats minplayers="2"																	maxplayers="5"																	minplaytime="30"																	maxplaytime="60"																	playingtime="60"																	numowned="2960" >
+				<rating value="N/A">			<usersrated value="393" />			<average value="7.90936" />
+			<bayesaverage value="5.83622" />			<stddev value="1.40106" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.83923" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.83622" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="5.95041" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-30 01:19:40" />
 	<numplays>0</numplays>			<comment>(shrink)</comment>		<wantpartslist>-shrink</wantpartslist>		</item>
@@ -220,11 +233,11 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Railways of the Lost Atlas: Landmarks of the Lost Atlas</name>
 		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/wjrf4VbDFPx3MpnPmbV95w__original/img/bEfx1N8MaTMaNIZ6xJjImyXnZ7o=/0x0/filters:format(jpeg)/pic9715156.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/wjrf4VbDFPx3MpnPmbV95w__small/img/h9xOGVDase3uZe6yaQnfjs6ffaE=/fit-in/200x150/filters:strip_icc()/pic9715156.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="7"																	minplaytime="60"																	maxplaytime="300"																	playingtime="300"																	numowned="968" >
-				<rating value="N/A">			<usersrated value="89" />			<average value="8.26629" />
-			<bayesaverage value="5.59743" />			<stddev value="1.74446" />
+		<stats minplayers="1"																	maxplayers="7"																	minplaytime="60"																	maxplaytime="300"																	playingtime="300"																	numowned="1028" >
+				<rating value="N/A">			<usersrated value="99" />			<average value="8.27778" />
+			<bayesaverage value="5.60538" />			<stddev value="1.6783" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.59743" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.60538" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-10-15 16:11:19" />
 	<numplays>0</numplays>			<comment>(shrink)</comment>				</item>
@@ -232,13 +245,13 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Root: The Exiles and Partisans Deck</name>
 		<yearpublished>2020</yearpublished>			<image>https://cf.geekdo-images.com/ci78uqda8Oz40A7wozLGaA__original/img/joHuZxT6XAMWr2jl-Kdd6QyQsRo=/0x0/filters:format(png)/pic6330375.png</image>
 		<thumbnail>https://cf.geekdo-images.com/ci78uqda8Oz40A7wozLGaA__small/img/D89paLyV9n6xE-NTQDRnn45MvHQ=/fit-in/200x150/filters:strip_icc()/pic6330375.png</thumbnail>
-		<stats minplayers="2"																	maxplayers="6"																																																																				numowned="20459" >
-				<rating value="N/A">			<usersrated value="3634" />			<average value="8.7151" />
-			<bayesaverage value="7.35523" />			<stddev value="1.14331" />
+		<stats minplayers="2"																	maxplayers="6"																																																																				numowned="20540" >
+				<rating value="N/A">			<usersrated value="3643" />			<average value="8.71492" />
+			<bayesaverage value="7.35471" />			<stddev value="1.1421" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.35523" />
-																<rank type="family" id="4664" name="wargames" friendlyname="War Game Rank" value="Not Ranked" bayesaverage="7.82021" />
-								<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.5479" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.35471" />
+																<rank type="family" id="4664" name="wargames" friendlyname="War Game Rank" value="Not Ranked" bayesaverage="7.82407" />
+								<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.54919" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 07:23:22" />
 	<numplays>0</numplays>			<comment>(open)
@@ -247,13 +260,13 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Root: The Underworld Expansion</name>
 		<yearpublished>2020</yearpublished>			<image>https://cf.geekdo-images.com/LzZVgiX-d1nA_MSmZmH5tA__original/img/QjducX9OMQbVZf6ei1bhuKRWlAs=/0x0/filters:format(jpeg)/pic4608840.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/LzZVgiX-d1nA_MSmZmH5tA__small/img/RlVbapd_2105eev01lqBqCA4tb0=/fit-in/200x150/filters:strip_icc()/pic4608840.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="6"																	minplaytime="60"																	maxplaytime="90"																	playingtime="90"																	numowned="30147" >
-				<rating value="N/A">			<usersrated value="6714" />			<average value="8.70541" />
-			<bayesaverage value="7.77575" />			<stddev value="1.10577" />
+		<stats minplayers="2"																	maxplayers="6"																	minplaytime="60"																	maxplaytime="90"																	playingtime="90"																	numowned="30246" >
+				<rating value="N/A">			<usersrated value="6735" />			<average value="8.70541" />
+			<bayesaverage value="7.77691" />			<stddev value="1.10633" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.77575" />
-																<rank type="family" id="4664" name="wargames" friendlyname="War Game Rank" value="Not Ranked" bayesaverage="8.0288" />
-								<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.91727" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.77691" />
+																<rank type="family" id="4664" name="wargames" friendlyname="War Game Rank" value="Not Ranked" bayesaverage="8.0291" />
+								<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.919" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 07:23:49" />
 	<numplays>0</numplays>			<comment>(open)
@@ -262,12 +275,12 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Scythe: The Wind Gambit</name>
 		<yearpublished>2017</yearpublished>			<image>https://cf.geekdo-images.com/kcp2L5EPPr-okBb1jCtxpA__original/img/Z7yDWUewStx7ojT0dXKfuT7KJlc=/0x0/filters:format(jpeg)/pic3487272.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/kcp2L5EPPr-okBb1jCtxpA__small/img/WgVl13rTR8CIJos1iBek5BEbRbc=/fit-in/200x150/filters:strip_icc()/pic3487272.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="7"																	minplaytime="70"																	maxplaytime="140"																	playingtime="140"																	numowned="34756" >
-				<rating value="N/A">			<usersrated value="8028" />			<average value="7.76084" />
-			<bayesaverage value="7.17151" />			<stddev value="1.38785" />
+		<stats minplayers="1"																	maxplayers="7"																	minplaytime="70"																	maxplaytime="140"																	playingtime="140"																	numowned="34809" >
+				<rating value="N/A">			<usersrated value="8031" />			<average value="7.76123" />
+			<bayesaverage value="7.16974" />			<stddev value="1.38692" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.17151" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.26227" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.16974" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.26245" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 07:20:31" />
 	<numplays>0</numplays>			<comment>(open)
@@ -276,12 +289,12 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Steam: Map Expansion #1</name>
 		<yearpublished>2011</yearpublished>			<image>https://cf.geekdo-images.com/0xl3LHm2Yfj27vYKalcLYQ__original/img/J67H4ZMQGH7ZxgvVsFVunvVghKI=/0x0/filters:format(jpeg)/pic986211.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/0xl3LHm2Yfj27vYKalcLYQ__small/img/ZrYS2DABxOCMojDb7HKmeS1deyQ=/fit-in/200x150/filters:strip_icc()/pic986211.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="6"																	minplaytime="120"																	maxplaytime="240"																	playingtime="240"																	numowned="1545" >
+		<stats minplayers="2"																	maxplayers="6"																	minplaytime="120"																	maxplaytime="240"																	playingtime="240"																	numowned="1544" >
 				<rating value="N/A">			<usersrated value="319" />			<average value="7.75959" />
-			<bayesaverage value="5.76495" />			<stddev value="1.09278" />
+			<bayesaverage value="5.76397" />			<stddev value="1.09278" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.76495" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="5.86432" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.76397" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="5.86352" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 13:37:33" />
 	<numplays>0</numplays>			<comment>(open)
@@ -292,9 +305,9 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 		<thumbnail>https://cf.geekdo-images.com/rWcG5F94S6L6voEBCev9aQ__small/img/HAs3otEKQcJAsyNT_oREAUig0PU=/fit-in/200x150/filters:strip_icc()/pic6310573.png</thumbnail>
 		<stats minplayers="2"																	maxplayers="4"																	minplaytime="60"																	maxplaytime="60"																	playingtime="60"																	numowned="1443" >
 				<rating value="N/A">			<usersrated value="180" />			<average value="7.90833" />
-			<bayesaverage value="5.66537" />			<stddev value="1.11174" />
+			<bayesaverage value="5.66473" />			<stddev value="1.11174" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.66537" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.66473" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 13:37:41" />
 	<numplays>0</numplays>			<comment>(open)
@@ -303,12 +316,12 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Terraforming Mars: Colonies</name>
 		<yearpublished>2018</yearpublished>			<image>https://cf.geekdo-images.com/OyCyHETRL-RzzYKlF8jshA__original/img/SbCa7xHGKW3v8tYf2CwPYH4t0tQ=/0x0/filters:format(jpeg)/pic4193099.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/OyCyHETRL-RzzYKlF8jshA__small/img/WpvEB_JcNNPngED5fDPb3qZOUEA=/fit-in/200x150/filters:strip_icc()/pic4193099.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="5"																	minplaytime="120"																	maxplaytime="120"																	playingtime="120"																	numowned="32687" >
-				<rating value="N/A">			<usersrated value="8703" />			<average value="8.10206" />
-			<bayesaverage value="7.47497" />			<stddev value="1.28462" />
+		<stats minplayers="1"																	maxplayers="5"																	minplaytime="120"																	maxplaytime="120"																	playingtime="120"																	numowned="32739" >
+				<rating value="N/A">			<usersrated value="8722" />			<average value="8.10128" />
+			<bayesaverage value="7.47511" />			<stddev value="1.28456" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.47497" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.58624" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.47511" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="Not Ranked" bayesaverage="7.58557" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-12-04 13:32:57" />
 	<numplays>0</numplays>			<comment>(shrink)</comment>			<haspartslist>-shrink</haspartslist>	</item>
@@ -316,11 +329,11 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">Vinhos: Deluxe Edition – Expansion Bundle</name>
 		<yearpublished>2020</yearpublished>			<image>https://cf.geekdo-images.com/5Dp3lorhZcnGabTgWOkyNw__original/img/rwRj0vNIYs6YRlkpDrMlvezKIHg=/0x0/filters:format(jpeg)/pic6223732.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/5Dp3lorhZcnGabTgWOkyNw__small/img/VQKH9gb2N0nM7_-m42iHvS7I_5U=/fit-in/200x150/filters:strip_icc()/pic6223732.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="4"																	minplaytime="60"																	maxplaytime="135"																	playingtime="135"																	numowned="1243" >
+		<stats minplayers="1"																	maxplayers="4"																	minplaytime="60"																	maxplaytime="135"																	playingtime="135"																	numowned="1245" >
 				<rating value="N/A">			<usersrated value="145" />			<average value="8.16924" />
-			<bayesaverage value="5.64277" />			<stddev value="1.32526" />
+			<bayesaverage value="5.64221" />			<stddev value="1.32526" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.64277" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.64221" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-01-23 01:21:22" />
 	<numplays>0</numplays>							</item>
@@ -328,13 +341,13 @@ Maybe as we play more and learn the cards better, it&#039;ll open up. We&#039;ll
 	<name sortindex="1">War of the Ring: Lords of Middle-earth</name>
 		<yearpublished>2012</yearpublished>			<image>https://cf.geekdo-images.com/zt2LzaUrs-jETOzumDuXjw__original/img/Ub3Iu3UZvyDen8l13VggO2TMKuU=/0x0/filters:format(jpeg)/pic1450880.jpg</image>
 		<thumbnail>https://cf.geekdo-images.com/zt2LzaUrs-jETOzumDuXjw__small/img/W4nkpElzS8C9bTGJHIW2L6I_CSU=/fit-in/200x150/filters:strip_icc()/pic1450880.jpg</thumbnail>
-		<stats minplayers="2"																	maxplayers="4"																	minplaytime="180"																	maxplaytime="180"																	playingtime="180"																	numowned="13336" >
-				<rating value="N/A">			<usersrated value="2547" />			<average value="8.67642" />
-			<bayesaverage value="7.0318" />			<stddev value="1.18114" />
+		<stats minplayers="2"																	maxplayers="4"																	minplaytime="180"																	maxplaytime="180"																	playingtime="180"																	numowned="13357" >
+				<rating value="N/A">			<usersrated value="2554" />			<average value="8.67304" />
+			<bayesaverage value="7.02922" />			<stddev value="1.18627" />
 			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.0318" />
-																<rank type="family" id="4664" name="wargames" friendlyname="War Game Rank" value="Not Ranked" bayesaverage="7.9156" />
-								<rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank" value="Not Ranked" bayesaverage="7.50947" />
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="7.02922" />
+																<rank type="family" id="4664" name="wargames" friendlyname="War Game Rank" value="Not Ranked" bayesaverage="7.91107" />
+								<rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank" value="Not Ranked" bayesaverage="7.50436" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-09-22 07:32:29" />
 	<numplays>0</numplays>			<comment>2

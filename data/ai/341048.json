@@ -1,0 +1,53 @@
+{
+ "confidence": "medium",
+ "summary": "A lighter, more approachable pickup-and-deliver train game from Friedemann Friese, where you build rail lines across a modular selection of European cities and ferry passengers for points, paying tolls to use rivals' track. It's quicker and less fiddly than most 18xx-style train games, with a strong emphasis on route efficiency and reading the shared map.",
+ "praised": [
+  "quick to teach relative to other train games",
+  "high replayability from modular city selection",
+  "clever toll mechanic creates light tension without heavy conflict",
+  "solo mode works well"
+ ],
+ "criticised": [
+  "can feel a bit dry or mathematical",
+  "map/tile layout takes setup time",
+  "lighter strategic depth than Friese's heavier designs"
+ ],
+ "interaction": {
+  "level": "Medium",
+  "kind": "network building with toll-based interdependence",
+  "detail": "Players build rail connections on a shared board, and whoever's track you travel on charges you, so routes cross and interfere constantly even though each player tracks their own deliveries and lines separately. The map and track ownership are fully shared and visible to all."
+ },
+ "scoring": {
+  "subsystems": [
+   "delivery/contract fulfillment"
+  ],
+  "sources": [
+   "passenger delivery points",
+   "distance traveled",
+   "efficient route bonuses",
+   "unused movement points converted to VP"
+  ],
+  "winning_score": 100,
+  "tally": "running",
+  "shape": "sum",
+  "ends_by": [
+   "exhaustion",
+   "end_trigger"
+  ],
+  "how_you_win": "Players deliver passenger cards to matching cities over a fixed number of rounds or until the deck/track runs out, and whoever has banked the most points from deliveries and efficient travel wins."
+ },
+ "similar": [
+  "Ticket to Ride",
+  "Steam",
+  "Age of Steam",
+  "On the Underground",
+  "City of Trains"
+ ],
+ "teachers": [
+  "Watch It Played",
+  "Rahdo Runs Through",
+  "Before You Play"
+ ],
+ "_fingerprint": "2fcf202214da3fe1",
+ "_name": "Free Ride"
+}

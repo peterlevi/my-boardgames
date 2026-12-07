@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='utf-8'?>
+<items><item type="boardgame" id="306040">
+         <thumbnail>https://cf.geekdo-images.com/y6DEV5Qf6hyXpxRlafgOWw__small/img/aVefQAlc_n4d3GCToQYMluFpgBs=/fit-in/200x150/filters:strip_icc()/pic5314414.jpg</thumbnail>
+      <image>https://cf.geekdo-images.com/y6DEV5Qf6hyXpxRlafgOWw__original/img/9yTRhWdnV6l-EkLmmKZNlWa_DzE=/0x0/filters:format(jpeg)/pic5314414.jpg</image>
+   	                                  				
+				<name type="primary" sortindex="1" value="Merv: The Heart of the Silk Road" />
+			
+						                               				
+				<name type="alternate" sortindex="1" value="Merv: Au cœur de la route de la soie" />
+			    				
+				<name type="alternate" sortindex="1" value="Merv: El Corazón de la Ruta de la Seda" />
+			    				
+				<name type="alternate" sortindex="1" value="Merw: Das Herz der Seidenstraße" />
+			    				
+				<name type="alternate" sortindex="1" value="Мерв" />
+			    				
+				<name type="alternate" sortindex="1" value="木鹿：丝路之心" />
+			    				
+				<name type="alternate" sortindex="1" value="메르브: 실크로드의 심장" />
+			
+						               													<description>Merv: The Heart of the Silk Road is a tense economic game charting the rise and fall of the greatest city in the world.
+
+In Merv, players are vying to amass power and wealth in the prosperous heart of the Silk Road. Through careful court intrigue, timely donations to the grand mosque, and favorable trade deals, players attempt to redirect as much of that prosperity as possible into their own pockets.
+
+Meanwhile, beyond the city walls Mongol hordes approach. If you help construct the city walls, you give up on precious opportunities to build up your own stature, but leave it unprotected and you will burn with the city. Every decision is weighty and the consequences of each misstep are dire. Will you rise to prominence or fade into oblivion?
+
+&amp;mdash;description from the publisher
+
+</description>
+										      	               				<yearpublished value="2020" />
+						               				<minplayers value="1" />
+						               				<maxplayers value="4" />
+						      			<poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="173">
+			
+		<results numplayers="1">		
+					<result value="Best" numvotes="2" />
+					<result value="Recommended" numvotes="39" />
+					<result value="Not Recommended" numvotes="62" />
+				</results>					
+			
+		<results numplayers="2">		
+					<result value="Best" numvotes="10" />
+					<result value="Recommended" numvotes="74" />
+					<result value="Not Recommended" numvotes="46" />
+				</results>					
+			
+		<results numplayers="3">		
+					<result value="Best" numvotes="48" />
+					<result value="Recommended" numvotes="65" />
+					<result value="Not Recommended" numvotes="7" />
+				</results>					
+			
+		<results numplayers="4">		
+					<result value="Best" numvotes="75" />
+					<result value="Recommended" numvotes="39" />
+					<result value="Not Recommended" numvotes="9" />
+				</results>					
+			
+		<results numplayers="4+">		
+					<result value="Best" numvotes="0" />
+					<result value="Recommended" numvotes="2" />
+					<result value="Not Recommended" numvotes="50" />
+				</results>					
+	</poll>
+<poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+  <result name="bestwith" value="Best with 4 players" />
+  <result name="recommmendedwith" value="Recommended with 2–4 players" />
+</poll-summary> 			               				<playingtime value="90" />
+						               				<minplaytime value="90" />
+						               				<maxplaytime value="90" />
+						               				<minage value="14" />
+						      			<poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="20">
+			<results>		
+					<result value="2" numvotes="0" />
+					<result value="3" numvotes="0" />
+					<result value="4" numvotes="0" />
+					<result value="5" numvotes="0" />
+					<result value="6" numvotes="0" />
+					<result value="8" numvotes="0" />
+					<result value="10" numvotes="3" />
+					<result value="12" numvotes="4" />
+					<result value="14" numvotes="9" />
+					<result value="16" numvotes="4" />
+					<result value="18" numvotes="0" />
+					<result value="21 and up" numvotes="0" />
+				</results>					
+	</poll> 			      			<poll name="language_dependence" title="Language Dependence" totalvotes="17">
+			
+		<results>		
+					<result level="1" value="No necessary in-game text" numvotes="16" />
+					<result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+					<result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="1" />
+					<result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+					<result level="5" value="Unplayable in another language" numvotes="0" />
+				</results>					
+	</poll> 			      			 			      				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="1052" value="Arabian" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="1029" value="City Building" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="1021" value="Economic" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamecategory" id="1035" value="Medieval" />
+		
+									
+			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2919" value="Auction: Turn Order Until Pass" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2912" value="Contracts" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2011" value="Modular Board" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2911" value="Ownership" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2813" value="Rondel" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2004" value="Set Collection" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2940" value="Square Grid" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2939" value="Track Movement" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2827" value="Turn Order: Auction" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+		
+									
+			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="6480" value="Animals: Camels" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="19425" value="Cities: Baghdad (Iraq)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="18690" value="Cities: Samarkand (Uzbekistan)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="39749" value="Components: 5 x 5 Grids" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="22135" value="Crowdfunding: Spieleschmiede" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="119625" value="Series: Euro Trilogy (Osprey Games)" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamefamily" id="67010" value="Theme: Silk Road" />
+		
+									
+			
+
+			      			
+
+			      			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgameaccessory" id="372026" value="Merv: The Heart of the Silk Road – e-Raptor Organizer" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgameaccessory" id="334813" value="Merv: The Heart of the Silk Road – Laserox Organizer" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgameaccessory" id="365788" value="Merv: The Heart of the Silk Road – Tower Rex Organizer" />
+		
+									
+			
+
+			      			
+
+			      			
+
+			      			
+
+			      			
+
+			      			
+
+			      	      	      				
+		 			
+
+			
+		
+					<link type="boardgamedesigner" id="100575" value="Fabio Lopiano" />
+		
+									
+			
+
+			      				
+		 			
+
+			
+		
+					<link type="boardgameartist" id="64844" value="Ian O'Toole" />
+		
+									
+			
+
+			      	      				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="29313" value="Osprey Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="35491" value="Atalia" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="35928" value="Banana Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="29194" value="GaGa Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="42147" value="Giant Roc" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="30677" value="Maldito Games" />
+		
+									
+				
+		 			
+
+			
+		
+					<link type="boardgamepublisher" id="39249" value="sternenschimmermeer" />
+		
+									
+			
+
+			
+			<videos total="124">
+						<video id="644436" title="Merv: The Heart of the Silk Road – Rozpakowujemy! Jak wyglądają komponenty od Osprey Games?" category="unboxing" language="Polish" link="http://www.youtube.com/watch?v=DGCq28JL-is" username="MaMiKr" userid="1722436" postdate="2026-12-06T02:00:11-06:00" />
+						<video id="643459" title="Unboxing and Commentary of Merv" category="unboxing" language="English" link="http://www.youtube.com/watch?v=EOKUbgx4UlQ" username="culblu" userid="966806" postdate="2026-11-30T11:59:13-06:00" />
+						<video id="596271" title="Merv: Heart of the Silk Road - Discussion" category="review" language="English" link="http://www.youtube.com/watch?v=C6OmpyOARwo" username="FantasyNerd8" userid="1029024" postdate="2026-02-06T01:06:39-06:00" />
+						<video id="556227" title="[FR] Merv : le cœur de la route de la soie (1/3) | Ouverture de boîte | Découverte des composants" category="unboxing" language="French" link="http://www.youtube.com/watch?v=0LvQmQyj0Ys" username="AlbanSolo" userid="2891226" postdate="2025-05-28T08:47:21-05:00" />
+						<video id="530461" title="Uitleg &amp; review door Nox' Spellenzolder." category="instructional" language="Dutch" link="http://www.youtube.com/watch?v=QjFS_KGu4SY" username="Dharquen" userid="408533" postdate="2024-12-29T07:20:07-06:00" />
+						<video id="515337" title="Merv: The Heart of the Silk Road ... Full Playthrough by the Crabby Dice" category="session" language="English" link="http://www.youtube.com/watch?v=unnnKHo2Ta8" username="theCrabbyDice" userid="1287268" postdate="2024-09-22T10:02:21-05:00" />
+						<video id="506792" title="Apertura y Sinopsis - Merv: The Heart of the Silk Road" category="unboxing" language="Spanish" link="http://www.youtube.com/watch?v=F3T34GRaNIM" username="DicepairGames" userid="2753373" postdate="2024-07-29T23:52:04-05:00" />
+						<video id="480770" title="Merv: The Heart of the Silk Road - skrót zasad i moja opinia" category="review" language="Polish" link="http://www.youtube.com/watch?v=Ld65VT8B3gI" username="hrachubi" userid="628704" postdate="2024-02-10T15:13:12-06:00" />
+						<video id="455785" title="Let's play for four! Traders are preparing for the Mongol invasion!" category="session" language="Russian" link="http://www.youtube.com/watch?v=TgZx-lfoy24" username="reeboohin" userid="329613" postdate="2023-09-09T06:27:25-05:00" />
+						<video id="438452" title="Merv - LIVE!" category="session" language="Portuguese" link="http://www.youtube.com/watch?v=osDVQMfStcQ" username="lfigaro" userid="3046229" postdate="2023-05-20T07:10:02-05:00" />
+						<video id="434745" title="UNBOXING MERV - #indabox" category="unboxing" language="English" link="http://www.youtube.com/watch?v=o9TnIfFGm20" username="stocaylus" userid="2442273" postdate="2023-04-24T09:17:01-05:00" />
+						<video id="419460" title="Merv - Unboxing" category="unboxing" language="Spanish" link="http://www.youtube.com/watch?v=oBb_Tf8WEj8" username="Vgreen" userid="1227780" postdate="2023-01-21T21:56:45-06:00" />
+						<video id="409085" title="1 Vistazo: Merv - Turno Y Acción" category="instructional" language="Spanish" link="http://www.youtube.com/watch?v=iw2jmBbzTlQ" username="Skyjordi" userid="1589130" postdate="2022-11-13T11:52:19-06:00" />
+						<video id="396446" title="Летсплей в формате 5 ХОДОВ" category="session" language="Russian" link="http://www.youtube.com/watch?v=5nLoSCwBioo" username="snowbody" userid="201253" postdate="2022-08-29T05:19:53-05:00" />
+						<video id="383698" title="Unboxing Merv (No Talking)" category="unboxing" language="English" link="http://www.youtube.com/watch?v=H-KfTdpz3L8" username="nimasdj" userid="2204600" postdate="2022-06-03T03:54:35-05:00" />
+					</videos>
+
+	
+
+	
+	
+	
+   		<statistics page="1">
+								<ratings>
+			<usersrated value="4837" />
+			<average value="7.46124" />
+			<bayesaverage value="6.78438" />
+
+			<ranks>
+															<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="788" bayesaverage="6.78438" />
+																				<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="462" bayesaverage="6.92505" />
+												</ranks>
+
+			<stddev value="1.20512" />
+			<median value="0" />
+			<owned value="8930" />
+			<trading value="228" />
+			<wanting value="206" />
+			<wishing value="1442" />
+			<numcomments value="837" />
+			<numweights value="255" />
+			<averageweight value="3.4431" />
+			</ratings>
+								</statistics>
+     
+	
+          
+</item>
+</items>

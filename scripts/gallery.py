@@ -23,7 +23,7 @@ import time
 from common import ROOT, load_games
 
 OUT = ROOT / "data" / "gallery"
-API = ("https://api.geekdo.com/api/images?ajax=1&gallery=game&nosession=1"
+API = ("https://api.geekdo.com/api/image?ajax=1&gallery=game&nosession=1"
        "&objectid={id}&objecttype=thing&pageid=1&showcount=8&size=large"
        "&sort=hot")
 
@@ -74,6 +74,11 @@ def main():
             print(f"  {i}/{len(todo)}", flush=True)
         time.sleep(a.sleep)
     print(f"done: {ok} cached, {bad} failed")
+    if bad:
+        # Not fatal, so the rest of a sync still runs, but loud: a failure here
+        # means games go live without their photo gallery.
+        print(f"WARNING: gallery FAILED for {bad} game(s); they will show no "
+              "photos until this step succeeds", file=sys.stderr)
 
 
 if __name__ == "__main__":

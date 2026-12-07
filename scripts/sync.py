@@ -11,9 +11,9 @@ Runs the pipeline end to end:
 
     fetch.py     collection + any new games      (network, BGG API)
     plays.py     the play log, for "last played" (network, BGG API)
+    build.py     data/games.json                 (offline)
     thumbs.py    thumbnails for any new games    (network, image CDN)
     gallery.py   gallery image URLs, new games   (network, geekdo)
-    build.py     data/games.json                 (offline)
     enrich.py    opinion database, new games     (local `claude`, optional)
     bggids.py    BGG ids for newly named games   (network, BGG API)
     build.py     again, now with the opinions    (offline)
@@ -95,12 +95,13 @@ def main():
     if "--no-fetch" not in argv:
         run("fetch.py", *(["--full"] if full else []))
         run("plays.py")
-        run("thumbs.py", *(["--force"] if full else []))
-        run("gallery.py", *(["--force"] if full else []))
-    # build first: enrich.py reads games.json, so a newly added game has to be
-    # in it before it can be enriched.
+    # build first: enrich.py, thumbs.py and gallery.py all read games.json, so
+    # a newly added game has to be in it before they can see it.
     run("build.py")
     csv_note()
+    if "--no-fetch" not in argv:
+        run("thumbs.py", *(["--force"] if full else []))
+        run("gallery.py", *(["--force"] if full else []))
     if "--no-ai" not in argv:
         run("enrich.py", *(["--force"] if full else []))
         # enrich.py is what names the similar games, so their ids can only be

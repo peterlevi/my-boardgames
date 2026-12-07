@@ -357,7 +357,9 @@ def scales():
         # snaps to its stops.
         # `brief` is how the collapsed control says what is picked, with nine
         # filters sharing one row:
-        #   "level" — name the stops, always ("Med", "Med–High").
+        #   "level" — name the stops, always ("Fair", "Fair–High"): short
+        #             names, as "Low–Fair amount" alone pushed the ninth
+        #             filter onto a second line on a 14" laptop.
         #   "band"  — name one stop, but give a span as numbers: the band
         #             names here are phrases and two of them will not fit.
         #   "num"   — always the numbers being filtered on. Weight and time
@@ -367,7 +369,7 @@ def scales():
         # "≤ x" or "x+" rather than naming a stop nobody chose.
         "ix": {"min": 0, "max": 2, "step": 1, "unit": "", "snap": True,
                "brief": "level",
-               "stops": stops([("Low", 0, 0, "Low"), ("Fair amount", 1, 1, "Fair amount"),
+               "stops": stops([("Low", 0, 0, "Low"), ("Fair amount", 1, 1, "Fair"),
                                ("High", 2, 2, "High")])},
         # Weight is the one continuous axis, so its bands meet at the edge
         # rather than a step below it: writing 3.99 for "just under 4" leaves

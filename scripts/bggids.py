@@ -96,7 +96,29 @@ def pick(name, hits):
             # Lowest id, not shortest name: the original ("Caverna: The Cave
             # Farmers") predates its spin-offs ("Caverna: Cave vs Cave").
             return min(subs, key=lambda h: int(h["id"]))
-    return hits[0] if len(hits) == 1 else None
+    # A lone hit is accepted only when it is recognisably the same title:
+    # "Merv: The Silk Road" finds "Merv: The Heart of the Silk Road", but
+    # "City of Trains" must not settle for "Kansas City: The Tricks and Trains
+    # Expansion" just because BGG had nothing else.
+    if len(hits) == 1 and same_words(name, hits[0]["name"]):
+        return hits[0]
+    return None
+
+
+STOP = {"the", "a", "an", "of", "and", "&", "in", "on", "to", "for"}
+
+
+def words(name):
+    s = unicodedata.normalize("NFKD", name.lower())
+    s = "".join(c if c.isalnum() else " " for c in s
+                if not unicodedata.combining(c))
+    return {w for w in s.split() if w not in STOP}
+
+
+def same_words(name, hit_name):
+    """At least half the significant words of both titles are shared."""
+    a, b = words(name), words(hit_name)
+    return bool(a) and len(a & b) / len(a | b) >= 0.5
 
 
 def resolve(names, token, retry=False):
